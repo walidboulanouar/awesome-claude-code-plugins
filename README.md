@@ -209,6 +209,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [mobile-ux-optimizer](./plugins/mobile-ux-optimizer)
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition via `/genimage`. Uses `gemini-2.5-flash-image` (fast) and `gemini-3-pro-image-preview` (4K/search).
 - [onomastophes](./plugins/onomastophes)
+- [tierlistmaps](https://github.com/walidboulanouar/tierlistmaps-mcp) - Tier lists, 2x2 maps, alignment charts and maps of countries with real logos. Bundles the hosted tierlistmaps MCP server and a skill; Claude makes the map and gives you an edit link to drag things into place and download a PNG. No account or API key. Install: `/plugin marketplace add walidboulanouar/tierlistmaps-mcp`
 - [ui-designer](./plugins/ui-designer)
 - [ux](https://github.com/Laith0003/ux-skill)
 - [ux-researcher](./plugins/ux-researcher)
